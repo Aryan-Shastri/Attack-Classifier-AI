@@ -1,0 +1,7 @@
+predicted_label,Count,Percentage
+reconnaissance,4988,49.88
+unknown,3590,35.9
+xss,856,8.56
+path_traversal,527,5.27
+command_injection,37,0.37
+code_injection,2,0.02

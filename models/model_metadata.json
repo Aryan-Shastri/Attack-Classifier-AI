@@ -1,0 +1,48 @@
+{
+    "project": "Classification of Attacks using AI",
+    "candidate_model": "Random Forest - Extended",
+    "model_file": "random_forest_extended.joblib",
+    "status": "Experimental candidate",
+    "selection_basis": "Highest observed temporal-test Macro F1",
+    "training_records": 21668,
+    "testing_records": 426460,
+    "feature_names": [
+        "hour",
+        "day_of_week",
+        "is_weekend",
+        "request_count_so_far",
+        "time_gap_seconds",
+        "has_secondary_ip",
+        "time_gap_missing",
+        "payload_length",
+        "payload_entropy",
+        "has_payload",
+        "user_agent_length",
+        "has_user_agent"
+    ],
+    "label_mapping": {
+        "0": "code_injection",
+        "1": "command_injection",
+        "2": "path_traversal",
+        "3": "reconnaissance",
+        "4": "sqli",
+        "5": "unknown",
+        "6": "xss"
+    },
+    "label_source": "Rule-based weak supervision",
+    "preprocessing_file": "preprocessing_config.json",
+    "preprocessing_sha256": "c30a7bfbef1f3a0e921b238b5869efab8d5b12dcd33748cac26f99c33aa12647",
+    "model_sha256": "e6ac3cc629233bba10fd9db74a3c304d4c52e17afe597eb42fc62b144445a380",
+    "python_version": "3.12.10",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "sklearn_version": "1.9.1",
+    "joblib_version": "1.6.0",
+    "limitations": [
+        "Unknown labels are not verified benign traffic",
+        "XSS and code injection absent from temporal test",
+        "Only one SQL injection testing record",
+        "Independent ground-truth validation required",
+        "Separate validation required for model selection"
+    ]
+}

@@ -1,0 +1,13 @@
+Feature,Importance
+request_count_so_far,0.6410246672008284
+user_agent_length,0.1714263940300661
+payload_length,0.13135900141802828
+payload_entropy,0.04971280251695976
+hour,0.0027066156005344415
+time_gap_seconds,0.0024536780147948597
+has_secondary_ip,0.0009240409537612357
+day_of_week,0.0003914191914661991
+time_gap_missing,1.381073560737341e-06
+is_weekend,0.0
+has_payload,0.0
+has_user_agent,0.0

@@ -1,0 +1,48 @@
+{
+    "version": "1.0",
+    "median_time_gap": 0.0,
+    "missing_indicator": "time_gap_missing",
+    "behavioral_features": [
+        "hour",
+        "day_of_week",
+        "is_weekend",
+        "request_count_so_far",
+        "time_gap_seconds",
+        "has_secondary_ip",
+        "time_gap_missing"
+    ],
+    "extended_features": [
+        "hour",
+        "day_of_week",
+        "is_weekend",
+        "request_count_so_far",
+        "time_gap_seconds",
+        "has_secondary_ip",
+        "time_gap_missing",
+        "payload_length",
+        "payload_entropy",
+        "has_payload",
+        "user_agent_length",
+        "has_user_agent"
+    ],
+    "behavioral_log_features": [
+        "request_count_so_far",
+        "time_gap_seconds"
+    ],
+    "extended_log_features": [
+        "request_count_so_far",
+        "time_gap_seconds",
+        "payload_length",
+        "user_agent_length"
+    ],
+    "label_mapping": {
+        "code_injection": 0,
+        "command_injection": 1,
+        "path_traversal": 2,
+        "reconnaissance": 3,
+        "sqli": 4,
+        "unknown": 5,
+        "xss": 6
+    },
+    "scaling_applied": false
+}

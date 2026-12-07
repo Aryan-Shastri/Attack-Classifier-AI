@@ -1,0 +1,3 @@
+Model,Total,Correct,Incorrect,Accuracy (%)
+Random Forest - Baseline,426460,411469,14991,96.4848
+Random Forest - Extended,426460,420014,6446,98.4885

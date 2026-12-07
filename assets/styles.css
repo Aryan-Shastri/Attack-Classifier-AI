@@ -1,0 +1,114 @@
+/* Scoped styling for Sentinel AI — avoids fragile internal Streamlit selectors */
+
+.sentinel-hero {
+    background-color: #111B2B;
+    border: 1px solid #243247;
+    border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.sentinel-hero-title {
+    color: #F1F5F9;
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin: 0 0 0.35rem 0;
+    letter-spacing: -0.01em;
+}
+
+.sentinel-hero-subtitle {
+    color: #94A3B8;
+    font-size: 0.96rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.sentinel-card {
+    background-color: #111B2B;
+    border: 1px solid #243247;
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    margin-bottom: 0.9rem;
+}
+
+.sentinel-kpi {
+    background-color: #111B2B;
+    border: 1px solid #243247;
+    border-top: 3px solid #38BDF8;
+    border-radius: 10px;
+    padding: 0.95rem 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+.sentinel-kpi-label {
+    color: #94A3B8;
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.3rem;
+}
+
+.sentinel-kpi-value {
+    color: #F1F5F9;
+    font-size: 1.55rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.sentinel-kpi-sub {
+    color: #94A3B8;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+}
+
+.sentinel-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.sentinel-badge-high {
+    background-color: rgba(239, 68, 68, 0.14);
+    color: #FCA5A5;
+    border-color: rgba(239, 68, 68, 0.4);
+}
+
+.sentinel-badge-elevated {
+    background-color: rgba(245, 158, 11, 0.14);
+    color: #FCD34D;
+    border-color: rgba(245, 158, 11, 0.4);
+}
+
+.sentinel-badge-contextual {
+    background-color: rgba(56, 189, 248, 0.14);
+    color: #7DD3FC;
+    border-color: rgba(56, 189, 248, 0.4);
+}
+
+.sentinel-badge-unknown {
+    background-color: rgba(100, 116, 139, 0.18);
+    color: #CBD5E1;
+    border-color: rgba(100, 116, 139, 0.45);
+}
+
+.sentinel-badge-success {
+    background-color: rgba(34, 197, 94, 0.14);
+    color: #86EFAC;
+    border-color: rgba(34, 197, 94, 0.4);
+}
+
+.sentinel-code-block {
+    background-color: #0C1320;
+    border: 1px solid #243247;
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.84rem;
+    color: #E2E8F0;
+    white-space: pre-wrap;
+    word-break: break-word;
+}

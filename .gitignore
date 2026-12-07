@@ -1,0 +1,27 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Large raw logs & full training/testing datasets (not needed for runtime)
+data/
+*.log
+!samples/sample_logs.jsonl
+
+# Temporary exports & screenshots
+exports/
+tmp/
+*.tmp

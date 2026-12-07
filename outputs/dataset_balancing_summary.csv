@@ -1,0 +1,8 @@
+label,Original Dataset,Original Training,Undersampled Training,Testing
+code_injection,128,128,128,0
+command_injection,161,141,113,20
+path_traversal,927,839,646,88
+reconnaissance,1878858,1476723,10000,402135
+sqli,137,136,107,1
+unknown,251311,227095,10000,24216
+xss,758,758,674,0

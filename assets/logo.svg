@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Sentinel AI Logo">
+  <rect width="64" height="64" rx="14" fill="#111B2B" stroke="#243247" stroke-width="2"/>
+  <path d="M32 10 L50 18 V32 C50 43.5 42.2 51.8 32 55 C21.8 51.8 14 43.5 14 32 V18 Z" fill="#172337" stroke="#38BDF8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M24 33 L29.5 38.5 L41 26" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

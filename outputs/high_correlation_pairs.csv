@@ -1,0 +1,4 @@
+Feature 1,Feature 2,Correlation
+payload_length,payload_entropy,0.9795704345928297
+payload_length,has_payload,0.9533136861766784
+payload_entropy,has_payload,0.9577791076324285

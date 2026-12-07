@@ -1,0 +1,8 @@
+Metric,Value
+Benchmark Runs,3.0
+Records Per Run,10000.0
+Average Processing Time (Seconds),0.6409
+Minimum Processing Time (Seconds),0.497
+Maximum Processing Time (Seconds),0.7226
+Average Records Per Second,16060.2977
+Average Milliseconds Per Record,0.0641

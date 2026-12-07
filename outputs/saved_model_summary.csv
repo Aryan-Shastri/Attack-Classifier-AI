@@ -1,0 +1,7 @@
+Model,File,Features,Size (MiB)
+Logistic Regression - Baseline,logistic_regression_baseline.joblib,7,0.0015
+Logistic Regression - Extended,logistic_regression_extended.joblib,12,0.002
+Decision Tree - Baseline,decision_tree_baseline.joblib,7,0.0197
+Decision Tree - Extended,decision_tree_extended.joblib,12,0.0076
+Random Forest - Baseline,random_forest_baseline.joblib,7,2.7539
+Random Forest - Extended,random_forest_extended.joblib,12,1.1594
